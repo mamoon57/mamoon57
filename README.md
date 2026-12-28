@@ -1,6 +1,6 @@
 # Mamoon Idrees
 
-Platform engineer in Canberra. Day to day I work on backends and cloud: APIs, Terraform, Kubernetes, CI/CD on AWS and Azure.
+Platform engineer in Sydney. Day to day I work on backends and cloud: APIs, Terraform, Kubernetes, CI/CD on AWS and Azure.
 
 I am also building AI engineering work in Python. RAG, tool calling, agents, and small apps that sit on top of real services. The platform side still matters here. An LLM app still needs auth, logs, queues, and a way to ship.
 
