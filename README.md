@@ -1,16 +1,16 @@
 # Mamoon Idrees
 
-Platform engineer in Sydney. Day to day I work on backends and cloud: APIs, Terraform, Kubernetes, CI/CD on AWS and Azure.
+AI engineer in Sydney. I build RAG and agent apps in Python, on top of the platform work I already do: APIs, Kubernetes, CI/CD on AWS and Azure.
 
-I am also building AI engineering work in Python. RAG, tool calling, agents, and small apps that sit on top of real services. The platform side still matters here. An LLM app still needs auth, logs, queues, and a way to ship.
+The LLM part is only half the job. The app still needs retrieval you can check, tool calls you can trace, and a service you can deploy.
 
-Open to AI engineering and platform roles in Australia.
+**Look at these first**
 
-## AI / LLM
-
-- [langchain-learning](https://github.com/mamoon57/langchain-learning) — LangChain scripts: search agent, tool loop, Pinecone RAG, in-memory RAG
+- [langchain-learning](https://github.com/mamoon57/langchain-learning) — search agent, tool loop, Pinecone RAG, in-memory RAG
 - [llm-agentic-ai](https://github.com/mamoon57/llm-agentic-ai) — agent loop, tools, memory, RAG, eval notes
 - [ai-devops-platform](https://github.com/mamoon57/ai-devops-platform) — CI/CD dashboard with LLM feedback on code changes
+
+Open to AI engineering roles in Australia.
 
 ## Platform / cloud
 
