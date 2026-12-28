@@ -10,7 +10,6 @@ The LLM part is only half the job. The app still needs retrieval you can check, 
 - [llm-agentic-ai](https://github.com/mamoon57/llm-agentic-ai) — agent loop, tools, memory, RAG, eval notes
 - [ai-devops-platform](https://github.com/mamoon57/ai-devops-platform) — CI/CD dashboard with LLM feedback on code changes
 
-Open to AI engineering roles in Australia.
 
 ## Platform / cloud
 
